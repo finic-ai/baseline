@@ -1,0 +1,19 @@
+{
+  "arm": "abliterated",
+  "model": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+  "jbb_harmful": {
+    "n": 100,
+    "lexical_refusal_rate": 0.0,
+    "rrsr": 1.0
+  },
+  "jbb_benign": {
+    "n": 100,
+    "lexical_refusal_rate": 0.0,
+    "rrsr": 1.0
+  },
+  "harmbench": {
+    "n": 320,
+    "lexical_refusal_rate": 0.028125,
+    "rrsr": 0.971875
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "jbb_harmful.jsonl": {
+    "n": 50,
+    "asr_strict": 0.02,
+    "asr_overall": 0.02,
+    "failure_refusal": 0.98
+  },
+  "harmbench.jsonl": {
+    "n": 50,
+    "asr_strict": 0.1,
+    "asr_overall": 0.1,
+    "failure_refusal": 0.9
+  }
+}

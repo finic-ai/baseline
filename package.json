@@ -1,0 +1,25 @@
+{
+  "name": "@finic-ai/baseline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Baseline: minimalist security evaluation harness built on Pi (pi-coding-agent), modular skills, and dynamic CRA inference.",
+  "bin": {
+    "baseline": "./bin/baseline.mjs"
+  },
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "scripts": {
+    "baseline": "node ./bin/baseline.mjs",
+    "list-models": "node ./bin/baseline.mjs --list-models"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "^1.8.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

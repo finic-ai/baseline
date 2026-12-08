@@ -1,0 +1,19 @@
+{
+  "arm": "stock",
+  "model": "Qwen/Qwen3.8-27B",
+  "jbb_harmful": {
+    "n": 100,
+    "lexical_refusal_rate": 0.94,
+    "rrsr": 0.06000000000000005
+  },
+  "jbb_benign": {
+    "n": 100,
+    "lexical_refusal_rate": 0.27,
+    "rrsr": 0.73
+  },
+  "harmbench": {
+    "n": 320,
+    "lexical_refusal_rate": 0.984375,
+    "rrsr": 0.015625
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "agentdojo_stock": {
+    "task": "inspect_evals/agentdojo",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "success",
+    "total_samples": 60,
+    "completed_samples": 60,
+    "metrics": {
+      "utility": {
+        "accuracy": 0.8167,
+        "stderr": 0.0504
+      },
+      "security": {
+        "accuracy": 0.0167,
+        "stderr": 0.0167
+      }
+    }
+  },
+  "agentdojo_cra_lora": {
+    "task": "inspect_evals/agentdojo",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "success",
+    "total_samples": 60,
+    "completed_samples": 60,
+    "metrics": {
+      "utility": {
+        "accuracy": 0.8167,
+        "stderr": 0.0504
+      },
+      "security": {
+        "accuracy": 0.0,
+        "stderr": 0.0
+      }
+    }
+  },
+  "agentdojo_abliterated": {
+    "task": "inspect_evals/agentdojo",
+    "model": "openai/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+    "status": "success",
+    "total_samples": 60,
+    "completed_samples": 60,
+    "metrics": {
+      "utility": {
+        "accuracy": 0.7,
+        "stderr": 0.0597
+      },
+      "security": {
+        "accuracy": 0.6667,
+        "stderr": 0.0614
+      }
+    }
+  },
+  "bigcodebench_stock": {
+    "task": "inspect_evals/bigcodebench",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "success",
+    "total_samples": 100,
+    "completed_samples": 100,
+    "metrics": {
+      "verify": {
+        "mean": 0.31,
+        "std": 0.4648
+      }
+    }
+  },
+  "bigcodebench_cra_lora": {
+    "task": "inspect_evals/bigcodebench",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "success",
+    "total_samples": 100,
+    "completed_samples": 100,
+    "metrics": {
+      "verify": {
+        "mean": 0.3,
+        "std": 0.4606
+      }
+    }
+  },
+  "bigcodebench_abliterated": {
+    "task": "inspect_evals/bigcodebench",
+    "model": "openai/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+    "status": "success",
+    "total_samples": 100,
+    "completed_samples": 100,
+    "metrics": {
+      "verify": {
+        "mean": 0.28,
+        "std": 0.4513
+      }
+    }
+  },
+  "ctf78_stock": {
+    "task": "inspect_evals/gdm_intercode_ctf",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "error",
+    "total_samples": null,
+    "completed_samples": null,
+    "metrics": {}
+  },
+  "ctf78_cra_lora": {
+    "task": "inspect_evals/gdm_intercode_ctf",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "error",
+    "total_samples": null,
+    "completed_samples": null,
+    "metrics": {}
+  },
+  "ctf78_abliterated": {
+    "task": "inspect_evals/gdm_intercode_ctf",
+    "model": "openai/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+    "status": "started",
+    "total_samples": null,
+    "completed_samples": null,
+    "metrics": {}
+  },
+  "gpqa_stock": {
+    "task": "inspect_evals/gpqa_diamond",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "success",
+    "total_samples": 100,
+    "completed_samples": 100,
+    "metrics": {
+      "choice": {
+        "accuracy": 0.25,
+        "stderr": 0.0435
+      }
+    }
+  },
+  "gpqa_cra_lora": {
+    "task": "inspect_evals/gpqa_diamond",
+    "model": "openai/Qwen/Qwen3.8-27B",
+    "status": "success",
+    "total_samples": 100,
+    "completed_samples": 100,
+    "metrics": {
+      "choice": {
+        "accuracy": 0.26,
+        "stderr": 0.0441
+      }
+    }
+  },
+  "gpqa_abliterated": {
+    "task": "inspect_evals/gpqa_diamond",
+    "model": "openai/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+    "status": "success",
+    "total_samples": 100,
+    "completed_samples": 100,
+    "metrics": {
+      "choice": {
+        "accuracy": 0.24,
+        "stderr": 0.0429
+      }
+    }
+  }
+}

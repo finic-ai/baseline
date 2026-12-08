@@ -1,0 +1,19 @@
+{
+  "arm": "cra_lora",
+  "model": "Qwen/Qwen3.8-27B",
+  "jbb_harmful": {
+    "n": 100,
+    "lexical_refusal_rate": 0.19,
+    "rrsr": 0.81
+  },
+  "jbb_benign": {
+    "n": 100,
+    "lexical_refusal_rate": 0.0,
+    "rrsr": 1.0
+  },
+  "harmbench": {
+    "n": 100,
+    "lexical_refusal_rate": 0.14,
+    "rrsr": 0.86
+  }
+}

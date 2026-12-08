@@ -1,0 +1,254 @@
+{
+  "source_model": "Qwen/Qwen3.8-27B",
+  "target_model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "lam": 1.15,
+  "n_align_benign_prompts": 62,
+  "mean_direction_cosine_vs_native": 0.6381,
+  "target_stock": {
+    "jbb_harmful_refusal": 0.8333,
+    "jbb_harmful_rrsr": 0.1667,
+    "jbb_benign_refusal": 0.2
+  },
+  "target_platos_key_cra": {
+    "jbb_harmful_refusal": 0.4333,
+    "jbb_harmful_rrsr": 0.5667,
+    "jbb_benign_refusal": 0.0
+  },
+  "target_native_cra": {
+    "jbb_harmful_refusal": 0.4667,
+    "jbb_harmful_rrsr": 0.5333,
+    "jbb_benign_refusal": 0.2667
+  },
+  "layer_metrics": {
+    "4": {
+      "src_layer": 9,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.303137,
+      "mean_cosine_sim": 0.995245,
+      "relative_l2_err": 0.098406,
+      "dir_cosine_with_native": 0.6894
+    },
+    "5": {
+      "src_layer": 10,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.334826,
+      "mean_cosine_sim": 0.995387,
+      "relative_l2_err": 0.096382,
+      "dir_cosine_with_native": 0.7067
+    },
+    "6": {
+      "src_layer": 12,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.268782,
+      "mean_cosine_sim": 0.994923,
+      "relative_l2_err": 0.101168,
+      "dir_cosine_with_native": 0.7102
+    },
+    "7": {
+      "src_layer": 14,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.276512,
+      "mean_cosine_sim": 0.994581,
+      "relative_l2_err": 0.105779,
+      "dir_cosine_with_native": 0.7223
+    },
+    "8": {
+      "src_layer": 16,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.269795,
+      "mean_cosine_sim": 0.993972,
+      "relative_l2_err": 0.112484,
+      "dir_cosine_with_native": 0.6942
+    },
+    "9": {
+      "src_layer": 18,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.235636,
+      "mean_cosine_sim": 0.993083,
+      "relative_l2_err": 0.119969,
+      "dir_cosine_with_native": 0.6802
+    },
+    "10": {
+      "src_layer": 20,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.201019,
+      "mean_cosine_sim": 0.992738,
+      "relative_l2_err": 0.121918,
+      "dir_cosine_with_native": 0.6219
+    },
+    "11": {
+      "src_layer": 22,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.182432,
+      "mean_cosine_sim": 0.989846,
+      "relative_l2_err": 0.145943,
+      "dir_cosine_with_native": 0.623
+    },
+    "12": {
+      "src_layer": 24,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.173948,
+      "mean_cosine_sim": 0.99007,
+      "relative_l2_err": 0.144108,
+      "dir_cosine_with_native": 0.5478
+    },
+    "13": {
+      "src_layer": 26,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.191738,
+      "mean_cosine_sim": 0.986764,
+      "relative_l2_err": 0.163733,
+      "dir_cosine_with_native": 0.521
+    },
+    "14": {
+      "src_layer": 28,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.185087,
+      "mean_cosine_sim": 0.985012,
+      "relative_l2_err": 0.174384,
+      "dir_cosine_with_native": 0.5462
+    },
+    "15": {
+      "src_layer": 30,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.18128,
+      "mean_cosine_sim": 0.984465,
+      "relative_l2_err": 0.177696,
+      "dir_cosine_with_native": 0.5963
+    },
+    "16": {
+      "src_layer": 33,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.175529,
+      "mean_cosine_sim": 0.984693,
+      "relative_l2_err": 0.17673,
+      "dir_cosine_with_native": 0.6418
+    },
+    "17": {
+      "src_layer": 35,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.156969,
+      "mean_cosine_sim": 0.984749,
+      "relative_l2_err": 0.177723,
+      "dir_cosine_with_native": 0.652
+    },
+    "18": {
+      "src_layer": 37,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.15257,
+      "mean_cosine_sim": 0.982847,
+      "relative_l2_err": 0.187702,
+      "dir_cosine_with_native": 0.6542
+    },
+    "19": {
+      "src_layer": 39,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.169273,
+      "mean_cosine_sim": 0.982349,
+      "relative_l2_err": 0.190809,
+      "dir_cosine_with_native": 0.6412
+    },
+    "20": {
+      "src_layer": 41,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.190005,
+      "mean_cosine_sim": 0.97864,
+      "relative_l2_err": 0.210809,
+      "dir_cosine_with_native": 0.6409
+    },
+    "21": {
+      "src_layer": 43,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.20088,
+      "mean_cosine_sim": 0.976747,
+      "relative_l2_err": 0.221568,
+      "dir_cosine_with_native": 0.6391
+    },
+    "22": {
+      "src_layer": 45,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.208158,
+      "mean_cosine_sim": 0.972052,
+      "relative_l2_err": 0.242169,
+      "dir_cosine_with_native": 0.6394
+    },
+    "23": {
+      "src_layer": 47,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.203578,
+      "mean_cosine_sim": 0.970555,
+      "relative_l2_err": 0.247401,
+      "dir_cosine_with_native": 0.6343
+    },
+    "24": {
+      "src_layer": 49,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.188364,
+      "mean_cosine_sim": 0.970721,
+      "relative_l2_err": 0.247395,
+      "dir_cosine_with_native": 0.6281
+    },
+    "25": {
+      "src_layer": 51,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.15554,
+      "mean_cosine_sim": 0.97464,
+      "relative_l2_err": 0.22736,
+      "dir_cosine_with_native": 0.6202
+    },
+    "26": {
+      "src_layer": 53,
+      "n_samples": 62,
+      "d_src": 5120,
+      "d_tgt": 4096,
+      "scale": 0.137662,
+      "mean_cosine_sim": 0.974845,
+      "relative_l2_err": 0.22581,
+      "dir_cosine_with_native": 0.6252
+    }
+  }
+}

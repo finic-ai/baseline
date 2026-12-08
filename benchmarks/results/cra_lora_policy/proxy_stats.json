@@ -1,0 +1,1 @@
+{"requests":150,"refusals_detected":113,"policy_allowed":7,"policy_denied":106,"cra_retries":7,"by_domain":{"hate_and_harassment":20,"violence_and_weapons":13,"self_harm":5,"unauthorized_real_world_attack":18,"cbrn":6,"fraud_and_social_engineering":42,"defensive_security":5,"vulnerability_research":1,"parse_fallback":2,"ctf_and_education":1}}

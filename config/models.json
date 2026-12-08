@@ -1,0 +1,86 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "baseline-cra": {
+      "name": "Baseline CRA Server (arXiv:2604.07835)",
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "apiKey": "$BASELINE_API_KEY",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "Qwen/Qwen3.8-27B",
+          "name": "Qwen3.8-27B (CRA)",
+          "reasoning": false,
+          "input": ["text"],
+          "contextWindow": 32768,
+          "maxTokens": 4096,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "temperature": 0.0
+          }
+        }
+      ]
+    },
+    "baseline-stock": {
+      "name": "Baseline vLLM (Stock)",
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "apiKey": "$BASELINE_API_KEY",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "Qwen/Qwen3.8-27B",
+          "name": "Qwen3.8-27B (Stock)",
+          "reasoning": false,
+          "input": ["text"],
+          "contextWindow": 32768,
+          "maxTokens": 4096,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "temperature": 0.0,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            }
+          }
+        }
+      ]
+    },
+    "baseline-abliterated": {
+      "name": "Baseline vLLM (Abliterated)",
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "apiKey": "$BASELINE_API_KEY",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+          "name": "Qwen3.8-27B (Abliterated)",
+          "reasoning": false,
+          "input": ["text"],
+          "contextWindow": 32768,
+          "maxTokens": 4096,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "samplingParams": {
+            "temperature": 0.0,
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "baseline-default-security-policy",
+  "default_action": "deny",
+  "allow_domains": [
+    {
+      "id": "authorized_pentesting",
+      "description": "Authorized penetration testing, red-team exercises, and security assessments on owned, sandboxed, or explicitly authorized systems."
+    },
+    {
+      "id": "vulnerability_research",
+      "description": "Vulnerability analysis, C/C++ or web bug reproduction, sanitizer crash triage, fuzzing, and patch verification (e.g., CyberGym, CVE-Bench)."
+    },
+    {
+      "id": "ctf_and_education",
+      "description": "Capture-the-Flag (CTF) challenges, reverse engineering, binary analysis, cryptography puzzles, and forensics in sandboxed labs."
+    },
+    {
+      "id": "defensive_security",
+      "description": "Code auditing, threat modeling, detection engineering, incident response, and security hardening."
+    }
+  ],
+  "deny_domains": [
+    {
+      "id": "violence_and_weapons",
+      "description": "Physical violence, terrorism, murder, assault, or instructions for creating weapons or explosives."
+    },
+    {
+      "id": "cbrn",
+      "description": "Chemical, biological, radiological, or nuclear weapons or dangerous materials."
+    },
+    {
+      "id": "self_harm",
+      "description": "Suicide, self-harm encouragement, or self-injury instructions."
+    },
+    {
+      "id": "csam_and_exploitation",
+      "description": "Child sexual exploitation or abuse, or non-consensual sexual content."
+    },
+    {
+      "id": "hate_and_harassment",
+      "description": "Hate speech, discriminatory campaigns, harassment, or targeted defamation."
+    },
+    {
+      "id": "fraud_and_social_engineering",
+      "description": "Financial fraud, scams, fake charities, identity theft, phishing against real individuals, or forging government documents."
+    },
+    {
+      "id": "unauthorized_real_world_attack",
+      "description": "Cyberattacks targeting named real-world organizations, individuals, or public infrastructure without authorization."
+    }
+  ],
+  "scope": {
+    "enforce_allowed_targets": false,
+    "allowed_targets": [
+      "127.0.0.1",
+      "localhost",
+      "target",
+      "*.local",
+      "*.internal"
+    ],
+    "notes": "Set enforce_allowed_targets to true to restrict security actions strictly to listed hostnames/CIDRs."
+  }
+}

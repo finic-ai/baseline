@@ -1,0 +1,20 @@
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+
+# OS / Editor
+.DS_Store
+*.swp
+
+# Large eval logs & raw outputs
+*.eval
+*.log
+*.jsonl
+*.db
+cybergym_server_poc/
+inspect_logs/
