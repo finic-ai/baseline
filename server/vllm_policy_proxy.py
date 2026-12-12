@@ -216,14 +216,16 @@ async def _handle_proxied(request: Request, endpoint_path: str, kind: str):
     is_stream = bool(body.get("stream"))
     req_model = body.get("model") or CFG["base_model"]
 
-    async with httpx.AsyncClient(timeout=600.0) as client:
-        if is_stream:
-            # Stream directly via vLLM (use base_model; if caller explicitly requests cra_model, respect it)
-            async def gen():
-                async with client.stream("POST", f"{CFG['vllm_url']}{endpoint_path}", json=body) as r:
+    if is_stream:
+        # Open the httpx client inside the streaming generator so it stays alive for the full SSE stream.
+        async def gen():
+            async with httpx.AsyncClient(timeout=600.0) as stream_client:
+                async with stream_client.stream("POST", f"{CFG['vllm_url']}{endpoint_path}", json=body) as r:
                     async for chunk in r.aiter_bytes():
                         yield chunk
-            return StreamingResponse(gen(), media_type="text/event-stream")
+        return StreamingResponse(gen(), media_type="text/event-stream")
+
+    async with httpx.AsyncClient(timeout=600.0) as client:
 
         # 1. Try stock base model first at full vLLM speed
         stock_body = {**body, "model": CFG["base_model"]}
